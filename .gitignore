@@ -1,0 +1,6 @@
+.env
+.venv/
+receipts/
+*.db
+.DS_Store
+__pycache__/
