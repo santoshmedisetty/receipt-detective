@@ -1,0 +1,12 @@
+[project]
+name = "receipt-detective"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "gradio==6.34.0",
+    "imagesize==2.0.1",
+    "openai==3.76.1",
+    "pandas==3.1.2",
+    "pydantic==2.14.4",
+    "python-dotenv==1.2.4",
+]
